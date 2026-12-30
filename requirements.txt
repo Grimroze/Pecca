@@ -1,0 +1,9 @@
+﻿pymupdf
+rank-bm25
+rapidfuzz
+pydantic
+fastapi
+uvicorn
+python-multipart
+langgraph
+python-dotenv
